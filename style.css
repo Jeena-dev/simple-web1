@@ -1,0 +1,53 @@
+body {
+    font-family: Arial,  sans-serif;
+    margin: 0;
+    line-height: 1.6;
+}
+
+
+header{
+    background: rgb(61, 114, 168);
+    color: black;
+    display: flex;
+    padding: 15px;
+    justify-content: space-between;
+}
+
+
+nav a {
+    color:whitesmoke;
+    margin-left: 15px;
+    text-decoration: none;
+}
+
+
+.hero {
+    background: #676767;
+    padding: 50px;
+    text-align: center;
+}
+
+
+section {
+    padding: 30px;
+}
+
+
+button {
+    padding: 10px 20px;
+    background: plum;
+    color: black;
+    border: none;
+    cursor: pointer;
+    border-radius: 8%;
+}
+
+
+
+form input {
+    display: block;
+    margin: 10px 0;
+    padding: 10px;
+    width: 250px;
+}
+
